@@ -1,0 +1,19 @@
+# python-devtools-verification-resender-sms-resend-devtools-py
+
+> Python service example that resends an SMS verification message and reports its delivery state.
+
+## What this repository proves
+
+User outcome: A typed, testable Python decision that resends one verification message and surfaces its delivery state.
+Use case: developer-verification-diagnostics
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `infrai.sms.resend`
+
+Infrai capabilities used: sms.resend, sms.events
+Runnable entry points: see README.md
+Verification sources: `tests/test_verification_resender.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
